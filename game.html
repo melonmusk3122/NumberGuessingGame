@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Screen</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="game-screen">
+
+    <div class="game-container">
+        <h1 id="welcomeMessage">Hello! Welcome to the game screen</h1>
+        <p>Get ready to play Guess the Number!</p>
+
+        <!-- Number guessing input -->
+        <div class="game-input">
+            <input type="number" id="guessInput" placeholder="Enter your guess" disabled>
+            
+            <button id="guessBtn" class="btn-green" disabled>Submit</button>
+        </div>
+
+        <p id="hintMessage"></p>
+        
+    </div>
+
+    <!-- Lost popup -->
+    <div id="lostScreen">
+        <h1>You Lost!</h1>
+        <p>The number was <span id="targetNumberDisplay"></span></p>
+        <button id="retryBtn">Try Again</button>
+    </div>
+<div id="winScreen">
+    <h1>Congratulations!🎉</h1>
+    <p>You guessed the number correctly!</p>
+    <button id="playAgainBtn">Play Again</button>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
